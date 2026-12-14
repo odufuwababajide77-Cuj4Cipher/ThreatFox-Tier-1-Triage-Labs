@@ -2,8 +2,7 @@
 
 > **Lab Note:** This write-up is part of my **ThreatFox Tier 1 Triage Labs** series. The indicator details, timestamps, ASN, and sibling entries come straight from live `abuse.ch` ThreatFox records captured on `2026-12-14`. The internal host (`FIN-LAPTOP-09` / `10.10.18.72`) and ticket ID are simulated SOC queue context so I can practice full Tier 1 alert triage and escalation end to end.
 
-![ThreatFox Browse Feed showing Remcos C2 cluster](./screenshots/browse-feed.png)
-![ThreatFox Database Entry for IOC 2096606](./screenshots/ioc-2096606-detail.png)
+![ThreatFox Browse Feed showing Remcos C2 cluster](./screenshots/1797265211493.png)
 
 ## 1. Alert & Identification
 
