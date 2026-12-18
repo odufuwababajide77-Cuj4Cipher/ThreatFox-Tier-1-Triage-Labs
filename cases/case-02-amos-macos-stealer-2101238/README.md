@@ -54,7 +54,7 @@ Same-day `AMOS` family pivots (`2026-12-17 12:16:20–24 UTC` `/contact` cluster
 
 ## 4. Disposition
 
-**True Positive (Simulated) — Escalate immediately to Tier 2 / Incident Response.**
+**True Positive (Simulated)  Escalate immediately to Tier 2 / Incident Response.**
 
 ## 5. Recommended Actions
 
