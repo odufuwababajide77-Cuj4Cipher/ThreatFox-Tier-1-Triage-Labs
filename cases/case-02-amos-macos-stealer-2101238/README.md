@@ -2,8 +2,6 @@
 
 > **Lab Note:** Part of my **ThreatFox Tier 1 Triage Labs** series. All indicator values, timestamps, ASN data, tags, reference links, and sibling URLs come from live `abuse.ch` ThreatFox records captured on `2026-12-17`–`2026-12-18`. The macOS host (`DES-MACBOOK-04` / `10.10.24.61`) and ticket ID are simulated SOC queue context.
 
-![ThreatFox AMOS Family Overview](<img src="./screenshots/threatfox-case-2.png" alt="AMOS family overview screenshot" width="800" />)
-![ThreatFox Database Entry for IOC 2101238](<img src="./screenshots/threatfox-case-2-second-image.png" alt="ThreatFox IOC 2101238 detail screenshot" width="800" />)
 
 ## 1. Alert & Identification
 
