@@ -48,7 +48,8 @@ On the ThreatFox browse feed at `2026-12-14 09:46 UTC`, three sibling `Remcos` e
 * `66[.]92[.]183[.]140:443`
 * `66[.]253[.]111[.]164:443`
 
-Notice the port mix—standard `443` to blend in with HTTPS traffic alongside high ports like `2016` and `21901`. All three sibling `ip:port` pairs and related `drb-ra` entries were queued for perimeter firewall and DNS sweeps to check whether `FIN-LAPTOP-09` or any neighboring host talked to backup C2 listeners.
+Notice the port mix—standard `443` to blend in with HTTPS traffic alongside high ports like `2016` and `21901`. All three sibling `ip:port` pairs and related `drb-ra` entries were queued for perimeter firewall and DNS sweeps to check whether `FIN-LAPTOP-09` or any neighboring host talked to backup C2 listeners. 
+> **Firewall Recommendation:** `64[.]205[.]179[.]88` rotates across multiple high ports under `drb-ra`, so the firewall block should cover the entire IP (`64[.]205[.]179[.]88`), not just port `21901`.
 
 ## 4. Disposition
 
